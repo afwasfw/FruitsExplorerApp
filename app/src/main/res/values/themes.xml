@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.FruitsExplorer" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.FruitsExplorer" parent="Base.Theme.FruitsExplorer" />
+
+    <style name="Theme.FruitsExplorer.NoActionBar" parent="Theme.FruitsExplorer">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+</resources>
